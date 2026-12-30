@@ -176,6 +176,33 @@ export const portfolioData = {
         ui3: "",
         ui3Vertical: ""
       }
+    },{
+      id: "coreerp",
+      title: "CoreERP",
+      status: "En Desarrollo",
+      description: "Sistema ERP orientado a la gestión empresarial integral bajo una arquitectura de microservicios. Construido con C# / .NET 11, ASP.NET Core Web API, Entity Framework Core 11, SQL Server 2022, ASP.NET Core MVC y Docker Compose (despliegue multi-etapa con wait-for-it.sh y variables de entorno). Actualmente cuenta con UsuariosAPI (autenticación JWT, gestión de usuarios y roles) implementado y los demás servicios independientes estructurados en la solución.",
+      modules: [
+        { name: "UsuariosAPI", desc: "Autenticación JWT, gestión de usuarios y roles", done: true },
+        { name: "ClientesAPI", desc: "Gestión de clientes", done: false },
+        { name: "ProveedoresAPI", desc: "Gestión de proveedores", done: false },
+        { name: "ProductosAPI", desc: "Catálogo y administración de productos", done: false },
+        { name: "InventariosAPI", desc: "Control de existencias e inventario", done: false },
+        { name: "ComprasAPI", desc: "Órdenes y gestión de compras", done: false },
+        { name: "VentasAPI", desc: "Procesamiento de ventas y transacciones", done: false },
+        { name: "SucursalesAPI", desc: "Administración de sucursales", done: false },
+        { name: "ReportesAPI", desc: "Reportería y métricas", done: false },
+        { name: "WebApp", desc: "Interfaz web en ASP.NET Core MVC", done: false }
+      ],
+      skillsLearned: ["C# / .NET 11", "ASP.NET Core Web API", "ASP.NET Core Identity", "JWT Bearer", "Entity Framework Core 11", "SQL Server 2022", "ASP.NET Core MVC", "Swagger / OpenAPI", "Docker Compose"],
+      repoUrl: "https://github.com/leoCujcuj/CoreERP",
+      demoUrl: "",
+      displayed: false,
+      images: {
+        ui1: "",
+        ui2: "",
+        ui3: "",
+        ui3Vertical: ""
+      }
     }
   ]
 };

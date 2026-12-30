@@ -59,9 +59,17 @@ const Projects = () => {
                   }}
                   className={`border rounded-xl p-5 cursor-pointer text-left transition-all duration-300 select-none ${isSelected ? 'border-cyber-violet bg-cyber-violet/10 shadow-[0_0_20px_rgba(139,92,246,0.15)] scale-[1.01]' : 'border-slate-900/60 bg-slate-950/30 hover:border-slate-800/80 hover:bg-slate-950/60'}`}
                 >
-                  <div className="flex items-center gap-2 mb-2 font-mono text-[9px] uppercase tracking-widest text-slate-500">
-                    <Sparkles size={10} className={isSelected ? 'text-cyber-violet' : 'text-slate-600'} />
-                    Proyecto {idx + 1}
+                  <div className="flex items-center justify-between gap-2 mb-2 font-mono text-[9px] uppercase tracking-widest text-slate-500">
+                    <span className="flex items-center gap-2">
+                      <Sparkles size={10} className={isSelected ? 'text-cyber-violet' : 'text-slate-600'} />
+                      Proyecto {idx + 1}
+                    </span>
+                    {project.status && (
+                      <span className="inline-flex items-center gap-1 text-[8px] font-semibold px-1.5 py-0.5 rounded border border-cyber-emerald/40 bg-cyber-emerald/10 text-cyber-emerald">
+                        <span className="w-1 h-1 rounded-full bg-cyber-emerald animate-pulse" />
+                        {project.status}
+                      </span>
+                    )}
                   </div>
                   <h4 className={`font-sans font-bold text-base transition-colors duration-300 ${isSelected ? 'text-white' : 'text-slate-300'}`}>
                     {project.title}
@@ -88,11 +96,17 @@ const Projects = () => {
 
             {/* Cabecera del Proyecto */}
             <div className="bg-slate-900 border-b border-slate-900/80 px-4 py-3 flex flex-wrap justify-between items-center gap-3">
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
                 <span className="w-2.5 h-2.5 rounded-full bg-cyber-emerald" />
                 <h3 className="font-sans font-bold text-sm text-slate-100 uppercase tracking-wide">
                   Proyecto: {activeProject.title}
                 </h3>
+                {activeProject.status && (
+                  <span className="inline-flex items-center gap-1.5 font-mono text-[9px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded border border-cyber-emerald/40 bg-cyber-emerald/10 text-cyber-emerald">
+                    <span className="w-1.5 h-1.5 rounded-full bg-cyber-emerald animate-pulse" />
+                    {activeProject.status}
+                  </span>
+                )}
               </div>
 
               {/* Selector de Vista: Pestañas de diapositivas */}
@@ -124,8 +138,14 @@ const Projects = () => {
                         <div className="w-12 h-12 rounded-full bg-cyber-violet/10 border border-cyber-violet/30 flex items-center justify-center text-cyber-violet">
                           <Sparkles size={22} className="animate-pulse" />
                         </div>
-                        <span className="font-mono text-sm text-slate-300 font-medium">Capturas de pantalla próximamente</span>
-                        <span className="font-mono text-xs text-slate-500 max-w-sm">Próximamente se integrarán las capturas y vistas de la interfaz para este proyecto.</span>
+                        <span className="font-mono text-sm text-slate-300 font-medium">
+                          {activeProject.status ? 'Proyecto en desarrollo — capturas próximamente' : 'Capturas de pantalla próximamente'}
+                        </span>
+                        <span className="font-mono text-xs text-slate-500 max-w-sm">
+                          {activeProject.status
+                            ? 'La interfaz y los servicios siguen en construcción activa. Puedes seguir el avance en el repositorio de GitHub.'
+                            : 'Próximamente se integrarán las capturas y vistas de la interfaz para este proyecto.'}
+                        </span>
                       </div>
                     ) : (
                       slides.map((slide, sIdx) => {
@@ -232,6 +252,45 @@ const Projects = () => {
                     {activeProject.description}
                   </Paragraph>
                 </div>
+
+                {/* Módulos de arquitectura (cuando el proyecto los define) */}
+                {activeProject.modules && activeProject.modules.length > 0 && (
+                  <div className="space-y-3">
+                    <h4 className="font-mono text-[10px] text-cyber-emerald uppercase tracking-widest font-bold">
+                      // Arquitectura &amp; Módulos (Microservicios)
+                    </h4>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                      {activeProject.modules.map((mod) => (
+                        <div
+                          key={mod.name}
+                          className={`rounded-lg border px-3 py-2.5 flex items-start justify-between gap-2 ${
+                            mod.done
+                              ? 'border-cyber-emerald/35 bg-cyber-emerald/5'
+                              : 'border-slate-800/80 bg-bg-dark/60'
+                          }`}
+                        >
+                          <div className="min-w-0">
+                            <span className="font-mono text-[11px] font-semibold text-slate-200 block">
+                              {mod.name}
+                            </span>
+                            <span className="font-sans text-xs text-slate-400 font-light block">
+                              {mod.desc}
+                            </span>
+                          </div>
+                          <span
+                            className={`shrink-0 font-mono text-[8px] uppercase tracking-wider px-1.5 py-0.5 rounded border ${
+                              mod.done
+                                ? 'border-cyber-emerald/40 bg-cyber-emerald/15 text-cyber-emerald'
+                                : 'border-slate-700 bg-slate-900 text-slate-400'
+                            }`}
+                          >
+                            {mod.done ? 'Listo' : 'Pendiente'}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
 
               {/* Sección Común Inferior del Visor: Habilidades Aprendidas & Enlaces */}
