@@ -27,40 +27,40 @@ export const portfolioData = {
         id: "frontend",
         title: "Frontend Core",
         items: [
-          { name: "React.js", level: "Medio", progress: 80 },
-          { name: "TypeScript", level: "Medio", progress: 85 },
-          { name: "JavaScript / ES6+", level: "Medio", progress: 80 },
-          { name: "HTML5", level: "Alto", progress: 85 },
-          { name: "CSS3", level: "Medio", progress: 80 },
-          { name: "Tailwind CSS v4", level: "Medio", progress: 80 }
+          { name: "React.js" },
+          { name: "TypeScript" },
+          { name: "JavaScript / ES6+" },
+          { name: "HTML5" },
+          { name: "CSS3" },
+          { name: "Tailwind CSS v4" }
         ]
       },
       {
         id: "backend",
         title: "Backend & Bases de Datos",
         items: [
-          { name: "Node.js / Express", level: "Medio", progress: 85 },
-          { name: "NestJS", level: "Medio", progress: 80 },
-          { name: "Prisma ORM", level: "Medio", progress: 80 },
-          { name: "SQL (MySQL/PostgreSQL)", level: "Medio", progress: 75 },
-          { name: "MongoDB", level: "Medio", progress: 70 },
-          { name: "Java / Spring Boot", level: "Medio", progress: 50 },
-          { name: "C# / .Net", level: "Medio", progress: 65 },
-          { name: "Docker & Contenedores", level: "Medio", progress: 80 }
+          { name: "Node.js / Express" },
+          { name: "NestJS" },
+          { name: "Prisma ORM" },
+          { name: "SQL (MySQL/PostgreSQL)" },
+          { name: "MongoDB" },
+          { name: "Java / Spring Boot" },
+          { name: "C# / .Net" }
         ]
       },
       {
         id: "tools",
         title: "Herramientas",
         items: [
-          { name: "Git & GitHub", level: "Alto", progress: 85 },
-          { name: "Playwright / Jest", level: "Medio", progress: 75 },
-          { name: "Figma (UI/UX Design)", level: "Medio", progress: 65 },
-          { name: "Vite", level: "Alto", progress: 80 },
-          { name: "Redux", level: "Medio", progress: 65 },
-          { name: "Postman", level: "Alto", progress: 80 },
-          { name: "Jira", level: "Medio", progress: 60 },
-          { name: "Visual Studio Code", level: "Alto", progress: 95 }
+          { name: "Git & GitHub" },
+          { name: "Docker & Contenedores" },
+          { name: "Playwright / Jest" },
+          { name: "Figma (UI/UX Design)" },
+          { name: "Vite" },
+          { name: "Redux" },
+          { name: "Postman" },
+          { name: "Jira" },
+          { name: "Visual Studio Code" }
         ]
       }
     ]
@@ -93,13 +93,13 @@ export const portfolioData = {
       {
         title: "Desarrollador jr (Pre-Prácticas Profesionales)",
         company: "Great Place to Develop",
-        period: "Octubre 2025 - Noviembre 2025",
-        description: "Desarrollo de Software Frontend y Backend Jr, integracion de APIs RESTful"
+        period: "Octubre 2025 - Noviembre 2025 · 200 hrs",
+        description: "Apoyo en desarrollo de Software Frontend y Backend Jr, integración de servicios web y consumo de APIs RESTful en entorno ágil."
       },{
         title: "Desarrollador Full Stack Jr (Prácticas Profesionales)",
         company: "Great Place to Develop",
-        period: "Agosto 2026 - Octubre 2026",
-        description: "Desarrollo de GPD Pagos, plataforma empresarial (B2B/FinTech) en arquitectura monorepo modular. Backend con NestJS, Prisma ORM y PostgreSQL. Frontend con React, TypeScript y TanStack Query. Integración de IA (Claude) bajo gobernanza determinista, reportes con Puppeteer-Core/ExcelJS y pruebas automatizadas con Jest y Playwright."
+        period: "Agosto 2026 - Octubre 2026 · 400 hrs",
+        description: "Desarrollo de GPD Pagos, plataforma empresarial (B2B/FinTech) en arquitectura monorepo modular. Implementación de módulos clave como Cotizador de proyectos (con IA cualitativa - Claude), Gestión de colaboradores y perfiles, y Proyecciones financieras. Backend con NestJS, Prisma ORM y PostgreSQL; Frontend con React, TypeScript y TanStack Query; reportes con Puppeteer-Core/ExcelJS y pruebas automatizadas con Jest y Playwright."
       },
     ]
   },
@@ -125,7 +125,7 @@ export const portfolioData = {
       title: "Restaurant-Management-System",
       description: "Un sistema de gestión para restaurantes con funcionalidades de reserva, gestión de menú y control de inventario.",
       skillsLearned: ["Desarrollo de aplicaciones web con React", "Integración de APIs RESTful", "React-Native", "Diseño responsivo con Tailwind CSS"],
-      repoUrl: "https://github.com/ecujcuj-2024028/Restaurant-Management-System.git",
+      repoUrl: "https://github.com/leoCujcuj/Restaurant-Management-System.git",
       demoUrl: "",
       displayed: false,
       images: {
@@ -135,25 +135,11 @@ export const portfolioData = {
         ui3Vertical: "https://res.cloudinary.com/dscti2jte/image/upload/v1782600931/WhatsApp_Image_2026-06-27_at_4.53.53_PM_kypnw1.jpg"
       }
     },{
-      id: "notas",
-      title: "Notas",
-      description: "Una aplicación para gestionar notas con funcionalidades de Crear, Editar, Buscar y Eliminar (CRUD completo), búsqueda en tiempo real y filtrado dinámico.",
-      skillsLearned: ["React", "JavaScript", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
-      repoUrl: "https://github.com/ecujcuj-2024028/NotasApp.git",
-      demoUrl: "",
-      displayed: false,
-      images: {
-        ui1: "https://res.cloudinary.com/dscti2jte/image/upload/v1783232484/Captura_de_pantalla_2026-07-01_224920_ploryq.png",
-        ui2: "https://res.cloudinary.com/dscti2jte/image/upload/v1783232484/Captura_de_pantalla_2026-07-01_224902_jwlvls.png",
-        ui3: "",
-        ui3Vertical: ""
-      }
-    },{
       id: "Tienda",
       title: "Tienda Online",
       description: "Un sistema de gestión para tiendas con funcionalidades de inventario, ventas y gestión de clientes.",
       skillsLearned: ["Desarrollo con C#", "Integración de APIs RESTful", "ASP.NET Core", "Diseño con bootstrap"],
-      repoUrl: "https://github.com/ecujcuj-2024028/Tienda.git",
+      repoUrl: "https://github.com/leoCujcuj/Tienda.git",
       demoUrl: "",
       displayed: false,
       images: {
@@ -167,7 +153,7 @@ export const portfolioData = {
       title: "Gemini Radio - YouTube Music DJ",
       description: "Este proyecto es un orquestador e interfaz interactiva para un DJ de radio impulsado por Inteligencia Artificial (Gemini a través de OpenRouter) y síntesis de voz (ElevenLabs). Te permite reproducir música de YouTube Music, interactuar con un DJ por texto o voz, gestionar listas de reproducción, cola de reproducción, historial y me gustas/no me gustas en tiempo real.",
       skillsLearned: ["React", "Inteligencia Artificial", "Síntesis de Voz", "Integración de APIs RESTful", "Node.Js"],
-      repoUrl: "https://github.com/ecujcuj-2024028/IADJ.git",
+      repoUrl: "https://github.com/leoCujcuj/IADJ.git",
       demoUrl: "",
       displayed: false,
       images: {
